@@ -1,0 +1,174 @@
+# =============================================================================
+# ANDROID
+# =============================================================================
+
+# Gradle build outputs
+/build/
+app/build/
+**/build/
+
+# Gradle wrapper (keep gradlew scripts, ignore binary)
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration — never commit
+local.properties
+*.local.properties
+
+# Keystore & signing secrets
+*.jks
+*.keystore
+*.p12
+keystore.properties
+release.properties
+signing.properties
+
+# Google Services (contains API keys)
+google-services.json
+GoogleService-Info.plist
+
+# =============================================================================
+# ANDROID STUDIO / INTELLIJ IDEA
+# =============================================================================
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Captured profiler/logcat data
+/captures/
+
+# External native build directories
+.externalNativeBuild/
+.cxx/
+
+# =============================================================================
+# SECRETS & ENVIRONMENT
+# =============================================================================
+
+# Env files with credentials
+.env
+.env.*
+!.env.example
+!.env.template
+
+# API keys and secrets
+secrets.properties
+api_keys.properties
+credentials.json
+service-account.json
+
+# Firebase
+firebase.json
+.firebaserc
+
+# =============================================================================
+# GENERATED / COMPILED OUTPUT
+# =============================================================================
+
+# APKs, bundles, mappings
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ProGuard mapping (should be archived separately per release)
+**/mapping.txt
+**/seeds.txt
+**/usage.txt
+
+# Kotlin generated sources
+build/generated/
+
+# =============================================================================
+# NATIVE / C++
+# =============================================================================
+
+*.so
+*.o
+*.a
+obj/
+libs/
+
+# =============================================================================
+# macOS
+# =============================================================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# =============================================================================
+# WINDOWS
+# =============================================================================
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =============================================================================
+# LINUX
+# =============================================================================
+
+*~
+
+# =============================================================================
+# EDITOR ARTIFACTS
+# =============================================================================
+
+# VS Code
+.vscode/
+
+# Vim/Neovim
+*.swp
+*.swo
+*~
+
+# Emacs
+\#*\#
+.#*
+
+# =============================================================================
+# TESTING & COVERAGE
+# =============================================================================
+
+# Test results
+/test-results/
+/test-output/
+
+# Coverage reports
+/coverage/
+*.exec
+*.ec
+
+# JaCoCo
+jacocoTestReport/
+
+# =============================================================================
+# DEPENDENCY LOCK / CACHE
+# =============================================================================
+
+# Dependency verification (lock files are intentionally kept, but caches are not)
+.kotlin/
+
+# =============================================================================
+# CI / CD
+# =============================================================================
+
+# Fastlane output
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+fastlane/readme.md
+
+# =============================================================================
+# DOCUMENTATION (auto-generated)
+# =============================================================================
+
+/dokka/
+/docs/api/

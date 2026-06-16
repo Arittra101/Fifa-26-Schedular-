@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FIFA 26</string>
+    <string name="widget_title">FIFA 26 Matches</string>
+    <string name="widget_description">Live scores, today\'s fixtures and upcoming matches</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_upcoming">Upcoming</string>
+    <string name="tab_live">Live</string>
+</resources>
